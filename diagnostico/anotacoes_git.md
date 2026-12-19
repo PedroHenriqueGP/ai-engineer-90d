@@ -1,0 +1,18 @@
+# Anotações
+- pwd mostra o caminho do atual PATH
+- ls - mostra o que há nessa pasta, seja arquivo ou pasta com seus atributos
+- cd ~ - retoma o caminho da pasta do seu user
+- mkdir - Criar uma pasta
+- cd - abrir uma pasta indicando ela
+- cd .. - retornar a pasta "Mãe"
+- git config - lê, escreve e altera as configurações do Git em arquivos de texto simples
+- git clone - cria uma cópia completa de um repositório remoto
+- git status - mostra o estado atual do seu repositório local
+- git log --oneline - mostra o histórico de commits do repositório de forma compacta
+- git fecth - baixa commits, branches, tags e objetos novos de um repositório remoto
+- git push - envia os commits do seu repositório local para um repositório remoto
+- python -m venv - instala a pasta do ambiente virtual .venv
+- deactivate - desativar o ambiente virtual 
+- Remove-Item - remove o item do repositório
+- code . - abre o VS CODE no atual PATH
+- .gitignore - Gitignore é um arquivo que define padrões e regras de pastas e arquivos que devem ser ignorados, como senhas de APIs, .Venv que é o ambiente próprio de cada máquina ou arquivo que são restaurados toda vez que roda
