@@ -1,0 +1,8 @@
+# Ambiente virtual: pasta pesada, específica desta máquina e recriável a qualquer momento
+.venv/
+
+# Cache que o Python gera sozinho ao importar módulos; é recriado a cada execução
+__pycache__/
+
+# Segredos (chaves de API, senhas); nunca podem ir para o GitHub
+.env
