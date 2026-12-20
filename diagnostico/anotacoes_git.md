@@ -1,18 +1,20 @@
 # Anotações
-- pwd mostra o caminho do atual PATH
+- pwd mostra o caminho no atual diretório 
 - ls - mostra o que há nessa pasta, seja arquivo ou pasta com seus atributos
 - cd ~ - retoma o caminho da pasta do seu user
 - mkdir - Criar uma pasta
 - cd - abrir uma pasta indicando ela
 - cd .. - retornar a pasta "Mãe"
-- git config - lê, escreve e altera as configurações do Git em arquivos de texto simples
-- git clone - cria uma cópia completa de um repositório remoto
+- git add - adiciona um item a staging area
+- git commit - faz um commit de um novo item no repositório online da sua máquina para nuvem
+- git config - altera as configurações do Git nos arquivos
+- git clone - cria uma cópia do repositório localmente
 - git status - mostra o estado atual do seu repositório local
-- git log --oneline - mostra o histórico de commits do repositório de forma compacta
-- git fecth - baixa commits, branches, tags e objetos novos de um repositório remoto
-- git push - envia os commits do seu repositório local para um repositório remoto
-- python -m venv - instala a pasta do ambiente virtual .venv
+- git log --oneline - mostra o histórico de commits do repositório
+- git fecth - baixa commits, branches, tags e objetos novos do repositório
+- git push - envia os commits do seu repositório local para o repositório em nuvem
+- python -m venv - ele cria o ambiente virtual
 - deactivate - desativar o ambiente virtual 
-- Remove-Item - remove o item do repositório
-- code . - abre o VS CODE no atual PATH
-- .gitignore - Gitignore é um arquivo que define padrões e regras de pastas e arquivos que devem ser ignorados, como senhas de APIs, .Venv que é o ambiente próprio de cada máquina ou arquivo que são restaurados toda vez que roda
+- Remove-Item - remove o item da pasta
+- code . - abre o VS CODE na atual pasta
+- .gitignore - Gitignore é um arquivo que define padrões e regras de pastas e arquivos que devem ser ignorados, como chaves de APIs, .Venv que é o ambiente próprio de cada máquina ou arquivo que são restaurados toda vez que roda
