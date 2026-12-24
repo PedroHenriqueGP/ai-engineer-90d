@@ -6,12 +6,12 @@
 - cd - abrir uma pasta indicando ela
 - cd .. - retornar a pasta "Mãe"
 - git add - adiciona um item a staging area
-- git commit - faz um commit de um novo item no repositório da sua máquina localmente
+- git commit - faz uma gravação da mudança realizada de um novo item no repositório da sua máquina localmente
 - git config - altera as configurações do Git nos arquivos
 - git clone - cria uma cópia do repositório localmente
 - git status - mostra o estado atual do seu repositório local
 - git log --oneline - mostra o histórico de commits do repositório
-- git fecth - realizar commits e branch para o repositório
+- git fetch - traz do GitHub as novidades e atualiza a origin/main, sem mexer nos seus arquivos nem na sua main
 - git push - envia os commits do seu repositório local para o repositório em nuvem
 - python -m venv - ele cria o ambiente virtual
 - .venv - como ativar: .\.venv\Scripts\Activate.ps1
